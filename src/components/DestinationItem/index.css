@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.destination-item {
+  width: 220px;
+  margin: 16px;
+}
+
+.destination-image {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.destination-name {
+  font-family: 'Open Sans';
+  font-size: 16px;
+  color: #000000;
+  margin-top: 8px;
+}

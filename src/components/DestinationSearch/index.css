@@ -1,0 +1,43 @@
+/* Write your CSS here */
+.destination-search-container {
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  padding: 32px;
+}
+
+.heading {
+  text-align: center;
+  font-family: 'Roboto';
+  color: #0f172a;
+  margin-bottom: 24px;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 8px 12px;
+  width: 300px;
+  margin: 0 auto 32px auto;
+  border-radius: 8px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 16px;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.destinations-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
